@@ -180,6 +180,13 @@ img {
   transform: scale(0.97);
 }
 
+/* Printing (e.g. legal pages "Save as PDF"): leave out the site navigation */
+@media print {
+  [data-print-hide] {
+    display: none !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

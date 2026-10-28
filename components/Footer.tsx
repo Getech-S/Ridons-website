@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import StoreButton from "./comingSoon/StoreButton";
 import styles from "./Footer.module.css";
 
@@ -12,19 +13,19 @@ const SOCIALS = [
 ];
 
 const LEGAL = [
-  { label: "Terms and Conditions", href: "#" },
-  { label: "Privacy", href: "#" },
-  { label: "Cookies", href: "#" },
+  { label: "Terms and Conditions", href: "/legal" },
+  { label: "Privacy", href: "/legal/privacy" },
+  { label: "Cookies", href: "/legal/privacy#website-waitlist-and-cookies" },
 ];
 
 export default function Footer() {
   return (
-    <footer className={styles.footer} data-reveal="up">
+    <footer data-print-hide className={styles.footer} data-reveal="up">
       <div className={styles.top}>
         <div className={styles.brand}>
-          <a href="#top" aria-label="Ridons home">
+          <Link href="/" aria-label="Ridons home">
             <Image src="/images/footer-logo.svg" alt="Ridons" width={108} height={27} className={styles.logo} />
-          </a>
+          </Link>
           <ul className={styles.socials}>
             {SOCIALS.map((s) => (
               <li key={s.label}>
@@ -51,7 +52,7 @@ export default function Footer() {
         <ul className={styles.legal}>
           {LEGAL.map((l) => (
             <li key={l.label}>
-              <a href={l.href}>{l.label}</a>
+              <Link href={l.href}>{l.label}</Link>
             </li>
           ))}
         </ul>
