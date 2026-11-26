@@ -1,353 +1,276 @@
 import type { LegalDoc } from "./types";
 
-// Source: "03 – Ridons Terms of Use – Riders (Drivers) – DRAFT v2" (15 October 2026).
+// Source: terms-riders.html (Last updated: 23 November 2026).
 export const termsRiders: LegalDoc = {
   slug: "terms-riders",
   shortTitle: "Rider Terms",
-  title: "Ridons Terms of Use – Riders",
+  title: "Ridons Terms of Use for Riders (Motari)",
   subtitle: "Rider agreement for moto-taxi riders (motari)",
   description:
-    "The Ridons rider agreement for moto-taxi riders (motari): joining and verification, commission and payouts, freedom to work elsewhere, the Rider Code of Conduct and appeals.",
-  effectiveDate: "[date]",
-  lastUpdated: "[date]",
+    "Terms of Use for Riders (Motari) for Ridons, the moto-taxi app by Aivize Labs Ltd, Kigali.",
+  effectiveDate: "23 November 2026",
+  lastUpdated: "23 November 2026",
   summaryTitle: "The main points",
   summary: [
-    "You are your own boss. You choose when to go online and which offers to accept.",
-    "Ridons takes 8% of the agreed fare on completed trips. No sign-up fee, no weekly fee, no other charges.",
-    "You are free to work on other apps and take street passengers. Ridons will never penalise you for that.",
-    "Keep your documents valid, carry two helmets, carry one passenger, and agree the fare in the app.",
-    "No one is removed permanently without written reasons, a chance to respond, review by a person, and a right to appeal.",
-    "Every trip builds a verified work record you can choose to use for savings, insurance and finance.",
+    "You work for yourself. You decide when to go online and which offers to take — saying no does not hurt your standing.",
+    "We take 8% of the agreed price on each finished trip. No sign-up fee, no daily fee, no subscription. No ride, no charge.",
+    "You can use other apps and pick up street passengers. We will not punish you for it.",
+    "Keep your documents valid, carry two good helmets, carry one passenger, and always enter the passenger's 4-digit start code.",
+    "No account is closed for good without written reasons first, a decision made by a person, and a 14-day right to appeal.",
+    "Every finished trip builds your Ridons record. Nobody else sees it unless you agree.",
   ],
   sections: [
     {
-      id: "the-parties-and-our-relationship",
-      title: "The parties and our relationship",
+      id: "welcome",
+      title: "Welcome",
       blocks: [
         {
           type: "p",
-          text: '**1.1** This agreement is between [Company legal name], KG 24 St, Kigali, Rwanda ("Ridons", "we") and you, the rider named in the rider app ("you").',
+          text: 'Ridons helps you find passengers in Kigali. We are **Aivize Labs Ltd** (TIN 150381415), KG 24 Ave, Gasabo, Kigali. When you tap "I agree" in the app, you accept these terms. Our {{Privacy Policy|/legal/privacy}}, also in the app under Settings, then Privacy, explains how we use your data.',
         },
         {
           type: "p",
-          text: "**1.2** Ridons provides a technology platform that connects you with passengers. You provide the transport service yourself, as an independent moto-taxi operator holding your own RURA authorisation. You are not an employee of Ridons. [Lawyer to confirm wording against Law No 66/2018 regulating labour in Rwanda.]",
+          text: 'Some things need your permission separately, and the app asks you for each one on its own screen: using your location in the background while you are online, the live selfie and background check, and sharing your record with a bank, insurer or saving scheme. Tapping "I agree" to these terms is not that permission.',
         },
         {
           type: "p",
-          text: "**1.3** You may belong to a moto-taxi cooperative. This agreement does not change your obligations to your cooperative.",
-        },
-        {
-          type: "p",
-          text: "**1.4** You accept this agreement in the rider app [and, during the pilot, by signing a paper copy]. It applies together with the {{Ridons Privacy Policy|/legal/privacy}} and the {{Rider Code of Conduct|#rider-code-of-conduct}} in section 9.",
+          text: "Ridons is in its pilot phase. We are working with RURA toward our operating licence. Some features may change during the pilot. We will tell you first.",
         },
       ],
     },
     {
-      id: "who-can-ride-with-ridons",
-      title: "Who can ride with Ridons",
+      id: "your-work-is-your-own",
+      title: "Your work is your own",
       blocks: [
-        { type: "p", text: "To join, and to stay active, you must have:" },
         {
           type: "ul",
           items: [
-            "a valid Rwandan national ID (or valid residence documents) and be at least [21] years old;",
-            "a valid driving licence for motorcycles (category A);",
-            "a valid RURA motorcycle transport authorisation, and cooperative membership where the law requires it;",
-            "valid motor insurance that covers passengers;",
-            "a roadworthy motorcycle with a valid plate and inspection, registered to you or used with the owner's written permission;",
-            "two approved helmets in good condition – one for you and one for the passenger;",
-            "a smartphone that can run the rider app and a mobile money number in your name;",
-            "a satisfactory background check, where the law allows it.",
+            "You are not a Ridons employee. You work for yourself, and Ridons helps you find passengers.",
+            "You decide when to go online and which offers to take. Saying no does not hurt your standing.",
+            "You can use other apps and pick up street passengers. We will not punish you for it.",
+            "If the law says you must belong to a cooperative, stay in it. Ridons does not replace it.",
           ],
         },
       ],
     },
     {
-      id: "joining-verification-and-training",
-      title: "Joining: verification and training",
+      id: "what-you-need-to-ride-with-us",
+      title: "What you need to ride with us",
+      blocks: [
+        {
+          type: "ul",
+          items: [
+            "A valid national ID.",
+            "A valid motorcycle driving licence.",
+            "A valid RURA motorcycle-taxi permit.",
+            "Motor insurance that covers passengers.",
+            "A roadworthy motorcycle with valid registration and plate. If you rent it, the owner's permission.",
+            "Two good helmets, one for the passenger.",
+            "A smartphone that runs the Ridons rider app, with location turned on while you are online.",
+          ],
+        },
+        {
+          type: "p",
+          text: "Before your first trip, we check your documents, run a background check where the law allows, and match a live selfie to your ID photo. The app explains this and asks for your agreement on a separate screen before it opens the camera. If you do not agree, we cannot verify you and you cannot ride with Ridons. Upload new documents before the old ones expire. If a document expires, we pause your account. It restarts when we have checked the new one.",
+        },
+        {
+          type: "p",
+          text: "Your account is for you only. Never let anyone else ride on it.",
+        },
+      ],
+    },
+    {
+      id: "doing-a-trip",
+      title: "Doing a trip",
       blocks: [
         {
           type: "ol",
           items: [
-            "Sign up in the rider app with your phone number.",
-            "Upload your documents and take a live selfie. We compare it with your ID photo [and verify through NIDA where available].",
-            "Our onboarding officer checks your documents and motorcycle.",
-            "Attend a free training session (about 2 hours): using the app, agreeing fares, safety and SOS, passenger care, and your earnings.",
-            "Accept this agreement. Your account is approved and you can go online.",
+            "You see offers near you, with the reference price the passenger saw.",
+            "Accept, make one counter-offer, or skip.",
+            "When the passenger picks you, the price is fixed. Do not ask for more, even if the trip takes longer. If RURA sets a maximum price, never go above it.",
+            "At pickup, check the passenger's name and ask for their 4-digit start code. Enter it in the app. Never start without it.",
+            "End the trip in the app. The passenger gets a receipt by SMS.",
+            "Do every Ridons trip in the app, so it is recorded and the passenger is protected.",
           ],
         },
-        { type: "note", text: "Ridons does not charge any fee to join or to be trained." },
       ],
     },
     {
-      id: "keeping-your-documents-valid",
-      title: "Keeping your documents valid",
+      id: "what-we-charge-and-how-you-get-paid",
+      title: "What we charge, and how you get paid",
       blocks: [
         {
           type: "p",
-          text: "The app reminds you 30 days and 7 days before a document expires. Upload the new document before it expires. If a document expires, your account pauses automatically and restarts as soon as the new document is approved. We may ask you to take a new selfie from time to time to confirm it is really you riding.",
+          text: "We take **8%** of the agreed price on each finished trip. That is all. No sign-up fee, no daily fee, no subscription. No ride, no charge.",
+        },
+        {
+          type: "note",
+          text: "Example: the agreed price is RWF 1,000. Our commission is RWF 80. You keep RWF 920.",
+        },
+        {
+          type: "ul",
+          items: [
+            "**Passenger pays cash:** you keep all the cash. The 8% is added to your balance, and you pay it weekly by mobile money to the Ridons number shown in your app.",
+            "**Passenger pays by mobile money:** we send you the price minus 8% to your mobile-money number within 24 hours.",
+            "If you do not pay your balance within 14 days, we remind you. If it stays unpaid 7 days after that, we may pause new offers until you pay. We charge no interest.",
+            "Your earnings statement in the app lists every trip.",
+            "If something looks wrong, tell us within 30 days. We will check it.",
+            "Taxes and contributions on your earnings are your responsibility.",
+            "If we ever change the commission or fees, we tell you in the app and by SMS at least 30 days before. We will not quietly lower your earnings.",
+          ],
         },
       ],
     },
     {
-      id: "using-the-app-and-getting-trips",
-      title: "Using the app and getting trips",
+      id: "your-ridons-record",
+      title: "Your Ridons record",
+      blocks: [
+        {
+          type: "p",
+          text: "Every finished trip builds your record: the trip, the price, how it was paid and our commission. You can see it and download it at any time while you have an account.",
+        },
+        {
+          type: "ul",
+          items: [
+            "If you stop riding but keep your account, you can still download your record for 12 months.",
+            "If you delete your account, download your record first. After deletion we keep only what the law requires, and you can no longer download it.",
+            "Nobody else sees it unless you agree. If a bank, insurer or saving scheme wants it, the app asks you first and tells you what will be shared. You can say no, and you can take your permission back later.",
+            "Your record is only extra proof. The bank or insurer decides. We do not promise any loan, insurance, motorcycle or income.",
+            "We never sell your record.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "staying-safe",
+      title: "Staying safe",
       blocks: [
         {
           type: "ul",
           items: [
-            "You decide when to go online and offline. There are no minimum hours.",
-            "When you are online, the app shares your location so passengers' offers can reach you. Going offline stops this.",
-            "You may accept an offer, ignore it, or make one counter-offer. Once the passenger chooses you, the fare is locked.",
-            "Do not ask for more than the agreed fare. Route changes or extra stops need a new fare agreed in the app.",
-            "How offers are shown to riders is explained in the app [e.g. based on distance to pickup]. Ridons does not give hidden priority to particular riders.",
+            "Follow traffic law and RURA rules.",
+            "One passenger. A clean helmet for them, fastened. Wear yours.",
+            "Never ride after alcohol or drugs.",
+            "Do not hold your phone while riding. Take offers only when stopped.",
+            "Rest when you are tired. We never reward speed, more trips or longer hours.",
+            "Press SOS if you or a passenger is in danger. Our team will call you.",
+            "Report any accident in the app within 24 hours.",
           ],
         },
       ],
     },
     {
-      id: "commission-and-how-you-are-paid",
-      title: "Commission and how you are paid",
-      blocks: [
-        {
-          type: "table",
-          head: ["Item", "Rule"],
-          rows: [
-            ["Commission", "8% of the agreed fare on each completed trip. Example: fare RWF 1,000 → commission RWF 80 → you keep RWF 920."],
-            ["Other fees", "None. No sign-up, subscription, equipment or booking fee."],
-            ["Cash trips", "You collect the full fare. The 8% commission is recorded in your account and paid to Ridons [weekly by mobile money]."],
-            ["Mobile money trips [once live]", "The passenger pays through the app. You receive the fare minus commission within [24 hours]."],
-            ["Cancellation fees", "[None during the pilot / paid in full to you]"],
-            ["Earnings statement", "Per trip, per day and per month in the app, downloadable at any time."],
-            [
-              "Unpaid commission",
-              "If commission on cash trips is more than [RWF x] or [14 days] overdue, we will remind you and may pause new trips until it is settled. We never charge interest or penalties without notice.",
-            ],
-          ],
-        },
-        {
-          type: "p",
-          text: "We will give you at least [30] days' notice in the app and by SMS before any change to the commission or fees, and we will notify RURA where required. We will not reduce your earnings through hidden changes to how the app works.",
-        },
-      ],
-    },
-    {
-      id: "freedom-to-work-elsewhere",
-      title: "Freedom to work elsewhere",
-      blocks: [
-        {
-          type: "p",
-          text: "You are free to use other ride-hailing apps, to take street passengers and to work any hours you choose. Ridons will not suspend, downgrade or penalise you for doing so. [If Ridons issues branded vests: Ridons vests remain Ridons property. Please do not wear the Ridons vest when carrying a passenger booked on another platform, so that passengers are not misled about who is responsible for their trip. Lawyer to confirm this is consistent with Art 13(3)(e).]",
-        },
-      ],
-    },
-    {
-      id: "taxes-and-your-own-costs",
-      title: "Taxes and your own costs",
-      blocks: [
-        {
-          type: "p",
-          text: "You are responsible for your own fuel, maintenance, insurance, licences, phone and data, and for declaring and paying any tax on your income. Your Ridons earnings statements can help you do this. Ridons will provide records to the Rwanda Revenue Authority only where the law requires.",
-        },
-      ],
-    },
-    {
-      id: "rider-code-of-conduct",
-      title: "Rider Code of Conduct",
-      blocks: [
-        { type: "h3", text: "Safety" },
-        {
-          type: "ul",
-          items: [
-            "Follow the traffic code and speed limits. Never carry more than one passenger.",
-            "Give the passenger a clean, approved helmet and make sure it is fastened before you move.",
-            "Never ride under the influence of alcohol or drugs, or when you are too tired to ride safely.",
-            "Do not use your phone by hand while riding. Mount it in a holder.",
-            "Keep your motorcycle roadworthy: brakes, lights, tyres and mirrors.",
-            "Wear your [Ridons vest / rider ID] so passengers can recognise you.",
-          ],
-        },
-        { type: "h3", text: "Respect for passengers" },
-        {
-          type: "ul",
-          items: [
-            "Be polite and honest. Confirm the passenger's name before starting the trip.",
-            "No harassment, threats, inappropriate comments or touching – ever.",
-            "Do not refuse or treat a passenger differently because of their sex, ethnicity, religion, disability, age or any other protected characteristic.",
-            "Help older passengers and passengers with disabilities where they ask.",
-            "Do not contact a passenger after the trip except through the app about a lost item.",
-          ],
-        },
-        { type: "h3", text: "Honesty" },
-        {
-          type: "ul",
-          items: [
-            "Use only your own account. Never let another person ride on your account.",
-            "Do not arrange trips off the app to avoid commission after receiving a passenger through Ridons.",
-            "Do not create fake trips, fake accounts or false complaints.",
-          ],
-        },
-      ],
-    },
-    {
-      id: "safety-tools-and-incidents",
-      title: "Safety tools and incidents",
+      id: "how-to-treat-passengers",
+      title: "How to treat passengers",
       blocks: [
         {
           type: "ul",
           items: [
-            "Use the SOS button if you or your passenger is in danger. Our safety team calls you back within 2 minutes and can alert police (112), traffic police (113) or an ambulance (912).",
-            "Report any accident, assault, threat or dangerous passenger in the app as soon as it is safe to do so.",
-            "You may end a trip and ask a passenger to get off at a safe place if they threaten your safety. Report it straight away.",
-            "Ridons will not retaliate against you for reporting a safety concern.",
+            "Be polite and respectful.",
+            "Never harass, threaten or touch a passenger without consent.",
+            "Never refuse or treat a passenger differently because of sex, ethnicity, religion, disability, age or any other reason the law protects.",
+            "Help a passenger who needs it, as far as it is safe.",
+            "After a trip, contact the passenger only to return a lost item.",
+            "No fake trips, fake accounts or fake GPS.",
           ],
         },
       ],
     },
     {
-      id: "cancellations-by-riders",
-      title: "Cancellations by riders",
+      id: "your-motorcycle-and-insurance",
+      title: "Your motorcycle and insurance",
       blocks: [
         {
           type: "p",
-          text: "Cancel only for a good reason (for example, the passenger cannot be found after [5] minutes, a breakdown, or a safety concern), and give the reason in the app. Frequent cancellations without good reason lead to coaching and, if they continue, a temporary pause.",
+          text: "You look after the motorcycle, its fuel or charging, and any traffic fines. Your motor insurance must stay valid and cover passengers.",
         },
       ],
     },
     {
-      id: "ratings-and-quality",
-      title: "Ratings and quality",
+      id: "ratings",
+      title: "Ratings",
       blocks: [
         {
           type: "p",
-          text: "Passengers rate each trip from 1 to 5 stars. You can see your average and comments (without the passenger's name). You can also rate passengers. A low rating first leads to support and coaching, not removal. Ratings caused by things outside your control (for example, traffic or an app failure) can be removed on request.",
+          text: "You can see your average rating and the comments. If it drops below 4.0, we talk to you first and offer help. A person checks before any further step. We ignore ratings caused by things outside your control, like app problems.",
         },
       ],
     },
     {
-      id: "warnings-suspension-deactivation-and-appeals",
-      title: "Warnings, suspension, deactivation and appeals",
-      blocks: [
-        {
-          type: "table",
-          head: ["Situation", "What happens"],
-          rows: [
-            ["Document expired", "Automatic pause until a valid document is approved"],
-            ["Low ratings or minor complaints", "Warning and coaching"],
-            [
-              "Serious safety complaint or suspected fraud",
-              "Temporary suspension while we investigate – immediate if needed for safety. We tell you why and aim to finish within [7] days.",
-            ],
-            [
-              "Confirmed serious misconduct, violence, fraud or account sharing",
-              "Permanent deactivation, only after written reasons, your chance to respond, and a decision by a person",
-            ],
-          ],
-        },
-        {
-          type: "p",
-          text: "**Appeal:** within [14] days through the app, by phone on [number], or in person at our office. A different staff member reviews it and gives you a written answer within [7] days. You may bring your cooperative representative.",
-        },
-      ],
-    },
-    {
-      id: "insurance-and-accidents",
-      title: "Insurance and accidents",
-      blocks: [
-        {
-          type: "p",
-          text: "You must keep motor insurance covering passengers valid at all times. After an accident, get help first, then report it in the app. Ridons will support you and the passenger with the insurance claim and work with the police. [Add any Ridons-arranged accident cover for riders – see A18.] Ridons does not replace your insurer.",
-        },
-      ],
-    },
-    {
-      id: "your-data-and-verified-work-record",
-      title: "Your data and your verified work record",
-      blocks: [
-        {
-          type: "p",
-          text: "We handle your data as set out in the {{Ridons Privacy Policy|/legal/privacy}}. Your trips create a verified record of your work. With your separate consent for each partner, you can share a summary of it with savings, insurance and finance partners such as Ejo Heza. You can stop sharing at any time, and choosing not to share never affects your trips.",
-        },
-      ],
-    },
-    {
-      id: "your-account",
-      title: "Your account",
-      blocks: [
-        {
-          type: "p",
-          text: "Keep your phone and login secure. Tell us at once if your phone is lost or someone else may be using your account. You are responsible for trips made on your account unless you told us it was compromised.",
-        },
-      ],
-    },
-    {
-      id: "ending-this-agreement",
-      title: "Ending this agreement",
+      id: "suspension-and-appeal",
+      title: "Suspension and appeal",
       blocks: [
         {
           type: "ul",
           items: [
-            "You can stop using Ridons and close your account at any time. We pay you anything we owe within [7] days, and you pay any commission owed.",
-            "Ridons may end this agreement only under {{section 13|#warnings-suspension-deactivation-and-appeals}}, or with [30] days' notice if we stop operating in your area.",
-            "Return any Ridons equipment you were given [if any].",
+            "**Paused:** a document expired. It restarts when the new one is checked.",
+            "**Suspended:** while we look into a safety complaint, suspected fraud or account sharing. We tell you why and hear your side.",
+            "**Closed for good:** for violence, harassment, serious safety breaches, fraud, account sharing, documents not renewed after 60 days, or repeated serious breaches after warnings. We give you the reasons in writing first and a person makes the decision, not only the app.",
+          ],
+        },
+        {
+          type: "p",
+          text: "If someone's safety is at risk, or to stop fraud, we may suspend you at once and explain right after.",
+        },
+        {
+          type: "p",
+          text: "You can appeal within 14 days in the app, by calling {{+250 789 914 381|tel:+250789914381}}, or through your cooperative. Someone who was not part of the first decision will review it, and we reply within 7 days. We will never punish you for complaining or raising a safety concern. If we close your account, we pay what we owe you within 7 days, and you can still download your record for 12 months unless you ask us to delete it.",
+        },
+      ],
+    },
+    {
+      id: "your-data",
+      title: "Your data",
+      blocks: [
+        {
+          type: "p",
+          text: "Our {{Privacy Policy|/legal/privacy}} explains it in full. While you are online, the app uses your location even when it is in the background, to show you offers, guide trips and keep you and passengers safe. When you go offline, it stops. Passengers see your first name, photo, plate number, rating and live position during a trip. We keep your documents and selfie safe and use them only to verify you and to follow the law.",
+        },
+      ],
+    },
+    {
+      id: "who-is-responsible",
+      title: "Who is responsible",
+      blocks: [
+        {
+          type: "ul",
+          items: [
+            "You are responsible for how you ride and for meeting the legal requirements of a moto-taxi rider.",
+            "We are responsible for running the app, paying you what we owe, protecting your data and treating you fairly.",
+            "Each of us pays for the harm we cause by breaking these terms or the law.",
+            "Nothing here takes away your rights under Rwandan law.",
           ],
         },
       ],
     },
     {
-      id: "responsibility",
-      title: "Responsibility",
+      id: "changes-leaving-and-disputes",
+      title: "Changes, leaving and disputes",
       blocks: [
         {
-          type: "p",
-          text: "**18.1** You are responsible for the transport service you provide and for following the law and this agreement.",
-        },
-        {
-          type: "p",
-          text: "**18.2** Ridons is responsible for operating the platform with reasonable care, paying you correctly and on time, handling your data lawfully, and treating you fairly under this agreement.",
-        },
-        {
-          type: "p",
-          text: "**18.3** Neither of us is responsible for losses caused by events outside our reasonable control. Nothing in this agreement limits liability that Rwandan law does not allow to be limited.",
-        },
-      ],
-    },
-    {
-      id: "changes-to-this-agreement",
-      title: "Changes to this agreement",
-      blocks: [
-        {
-          type: "p",
-          text: "We will tell you about material changes in the app and by SMS at least [30] days before they take effect, and explain them in Kinyarwanda. If you do not agree, you may close your account before the change applies.",
-        },
-      ],
-    },
-    {
-      id: "law-disputes-and-language",
-      title: "Law, disputes and language",
-      blocks: [
-        {
-          type: "p",
-          text: "This agreement is governed by the laws of Rwanda. We will first try to settle any disagreement through our support and appeals process, and with your cooperative if you wish. You may contact RURA. Unresolved disputes go to the competent courts of Rwanda. The Kinyarwanda, English and French versions have equal value; if they differ, the [Kinyarwanda / English] version applies.",
+          type: "ul",
+          items: [
+            "If we change these terms in an important way, we tell you in the app and by SMS 30 days before. If you disagree, you can stop riding with us.",
+            "You can stop riding at any time by going offline. Your account stays open until you delete it.",
+            "You can delete your account at any time: in the app go to Settings, then Account, then Delete account, or follow the steps at {{ridons.com/delete-account|/legal/delete-account}}. We delete your account and personal data within 30 days, except what the law or safety requires us to keep, as our Privacy Policy explains.",
+            "Deleting your account does not cancel money owed either way. Any commission you still owe stays owed, and we keep only the record needed to settle it. We pay you what we owe within 7 days.",
+            "Rwandan law applies. If we cannot settle a dispute together, through your cooperative, or with RURA's help, either of us can take it to the competent courts of Rwanda.",
+          ],
         },
       ],
     },
     {
       id: "contact",
       title: "Contact",
-      blocks: [{ type: "p", text: "**Rider support:** [number / WhatsApp] · [riders@ridons.com] · KG 24 St, Kigali · ridons.com" }],
-    },
-    {
-      id: "acceptance",
-      title: "Acceptance",
       blocks: [
         {
-          type: "note",
-          text: "I have read and understood these terms (in [Kinyarwanda / English / French]) and I agree to them.",
+          type: "p",
+          text: "Rider support: Phone / WhatsApp {{+250 789 914 381|tel:+250789914381}} · {{contact@ridons.com|mailto:contact@ridons.com}}",
         },
         {
           type: "p",
-          text: "Riders accept this agreement in the rider app [and, during the pilot, by signing a paper copy with their name, national ID, plate number and signature, countersigned by a Ridons onboarding officer].",
+          text: "We will explain these terms to you in Kinyarwanda, in person, if you ask.",
         },
       ],
     },

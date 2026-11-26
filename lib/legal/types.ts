@@ -22,7 +22,7 @@ export type Section = {
 };
 
 export type LegalDoc = {
-  slug: "privacy" | "terms-passengers" | "terms-riders";
+  slug: "privacy" | "terms-passengers" | "terms-riders" | "delete-account";
   /** Short name used in tabs, footer and the hub. */
   shortTitle: string;
   title: string;

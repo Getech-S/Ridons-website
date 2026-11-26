@@ -1,379 +1,334 @@
 import type { LegalDoc } from "./types";
 
-// Source: "01 – Ridons Privacy Policy (Passengers & Riders) – DRAFT v2" (15 October 2026).
+// Source: privacy.html (Last updated: 23 November 2026).
 export const privacy: LegalDoc = {
   slug: "privacy",
   shortTitle: "Privacy Policy",
   title: "Ridons Privacy Policy",
   subtitle: "For passengers and riders",
   description:
-    "How Ridons collects, uses, shares and protects personal data of passengers and moto-taxi riders in Rwanda, and how to use your rights.",
-  effectiveDate: "[date]",
-  lastUpdated: "[date]",
-  summaryTitle: "In short",
+    "Privacy Policy for Ridons, the moto-taxi app by Aivize Labs Ltd, Kigali.",
+  effectiveDate: "23 November 2026",
+  lastUpdated: "23 November 2026",
+  summaryTitle: "The short version",
   summary: [
-    "We collect only what we need to connect passengers with verified moto-taxi riders, keep trips safe, process payments and meet our duties to RURA.",
-    "We collect your location while you book or ride (passengers) and while you are online (riders). Go offline and rider location tracking stops.",
-    "We never sell your personal data.",
-    "Riders can choose to share their verified trip and earnings record with savings, insurance or finance partners. This is always optional and you can stop at any time.",
-    "You can see, correct, download or delete your data. Write to [privacy@ridons.com].",
+    "We collect only what we need to give you a safe ride.",
+    "We never sell your data. We do not show ads.",
+    "Riders: your trip record is yours. We share it only if you say yes.",
+    "The app asks your permission before it uses your location in the background, your camera for a selfie check, or shares your record.",
+    "You can see, correct or delete your data at any time, in the app or on this website.",
   ],
   sections: [
     {
-      id: "who-we-are",
+      id: "who",
       title: "Who we are",
       blocks: [
         {
-          type: "p",
-          text: 'Ridons is a ride-hailing app built in Kigali that connects passengers with independent moto-taxi riders (motari). Ridons is operated by [Company legal name], a company registered in Rwanda under company code [code], with its office at KG 24 St, Kigali, Rwanda ("Ridons", "we", "us"). Ridons is [authorised / licensed] by the Rwanda Utilities Regulatory Authority (RURA) under [authorisation number].',
+          type: "note",
+          text: "**Registered data controller.** Aivize Labs Ltd is registered with the National Cyber Security Authority (NCSA), Data Protection and Privacy Office, as a **Data Controller** under Law N° 058/2021 of 13/10/2021 on the protection of personal data and privacy. Registration number: **001/0018/1126** · Issued: 4 November 2026 · Valid until: 3 November 2028",
         },
         {
           type: "p",
-          text: "We are the data controller for personal data processed through the Ridons passenger app, rider app, website (ridons.com) and admin portal. We are registered as a data controller with the National Cyber Security Authority (NCSA) under [registration number].",
+          text: 'Ridons is run by **Aivize Labs Ltd** (TIN 150381415), KG 24 Ave, Gasabo, Kigali, Rwanda. This policy covers the Ridons passenger app, the Ridons rider app, our admin portal and ridons.com. We decide how your data is used, so the law calls us the "data controller".',
         },
-        { type: "p", text: "**Data Protection Officer:** [name] · [privacy@ridons.com] · [phone]" },
-      ],
-    },
-    {
-      id: "who-this-policy-covers",
-      title: "Who this policy covers",
-      blocks: [
         {
           type: "ul",
           items: [
-            "**Passengers** – people who book or take rides through the Ridons app, including anyone a passenger books for.",
-            "**Riders** – moto-taxi riders who apply to join, are active on, or have left Ridons.",
-            "**Trusted contacts** – people a user chooses to share trips with or to be contacted in an emergency.",
-            "**Website visitors** and waitlist sign-ups on ridons.com.",
+            "**NCSA registration:** registered as a Data Controller with the National Cyber Security Authority, registration number 001/0018/1126, valid until 3 November 2028.",
+            '**Data Protection Officer:** Joyeux Shalom Uwoyatoranije. Write to {{contact@ridons.com|mailto:contact@ridons.com?subject=Privacy}} with "Privacy" in the subject line.',
+            "**Where to find this policy:** in both apps under Settings, then Privacy, and at {{ridons.com/privacy|/legal/privacy}}.",
           ],
         },
         {
           type: "p",
-          text: "This policy should be read together with the {{Passenger Terms of Use|/legal/terms-passengers}} and the {{Rider Terms of Use|/legal/terms-riders}}.",
+          text: "Ridons is in its pilot phase. We are working with the Rwanda Utilities Regulatory Authority (RURA) toward our operating licence.",
+        },
+        {
+          type: "p",
+          text: "**Who this policy covers:** passengers, riders, people applying to become riders, trusted contacts that users add in the app, and visitors to ridons.com. It does not cover other organisations you meet through Ridons, such as a mobile-money company, a cooperative, a bank or an insurer. Their own privacy notices apply to them.",
         },
       ],
     },
     {
-      id: "data-we-collect",
-      title: "Data we collect",
+      id: "collect",
+      title: "What we collect, why, and our legal reason",
       blocks: [
-        { type: "h3", text: "3.1 Passengers" },
-        {
-          type: "table",
-          head: ["Category", "Examples", "Required?"],
-          rows: [
-            ["Account data", "Name, phone number (verified by one-time code), language, profile photo", "Name and phone: yes. Photo: optional"],
-            [
-              "Trip data",
-              "Pickup and destination, route, times, reference fare, your offers, the rider's counter-offer, agreed fare, cancellations, receipts",
-              "Yes, to provide the service",
-            ],
-            [
-              "Location",
-              "Precise location while the app is open to book, and during your trip",
-              "Yes while booking and riding; you can enter a pickup point manually",
-            ],
-            [
-              "Payment data",
-              "Payment method chosen (cash, MTN MoMo, Airtel Money), mobile money transaction reference and status. We do not store your mobile money PIN.",
-              "Yes, for paid trips",
-            ],
-            [
-              "Safety data",
-              "Trusted contacts, SOS alerts, trip-sharing links, incident reports, assistance needs you tell us about (for example, you need help getting on the moto)",
-              "Optional, except incident records",
-            ],
-            [
-              "Communications",
-              "Messages and masked calls between you and the rider, messages to our support team, complaint records",
-              "Yes when you use these features",
-            ],
-            ["Ratings and feedback", "Ratings and comments you give and receive", "Optional to give"],
-          ],
-        },
-        { type: "h3", text: "3.2 Riders" },
-        {
-          type: "table",
-          head: ["Category", "Examples", "Required?"],
-          rows: [
-            [
-              "Identity and contact",
-              "Full name, phone number, national ID number and copy, date of birth, photo, live selfie, cooperative membership, emergency contact",
-              "Yes",
-            ],
-            [
-              "Licences and vehicle",
-              "Driving licence (category A), RURA motorcycle authorisation, insurance certificate, plate number, motorcycle photo, inspection record",
-              "Yes (required by RURA, Art 14)",
-            ],
-            ["Background check", "Criminal record certificate result, where permitted by law", "Yes, where the law allows it"],
-            [
-              "Location",
-              "Precise location while you are online in the rider app, including when the app runs in the background, and during trips",
-              "Yes while online. Going offline stops collection.",
-            ],
-            [
-              "Trip and performance",
-              "Offers accepted or declined, counter-offers, trips, cancellations, ratings, complaints, safety incidents, training attendance",
-              "Yes",
-            ],
-            ["Earnings and payouts", "Fares, 8% commission, cash-commission balance, payout mobile money number, TIN where applicable", "Yes"],
-            [
-              "Financial-inclusion data",
-              "Your choice to connect partners (e.g. Ejo Heza, insurers, savings groups) and what you agree to share",
-              "Optional – only with your consent",
-            ],
-          ],
-        },
-        { type: "h3", text: "3.3 Collected automatically from all users" },
         {
           type: "p",
-          text: "Device model, operating system, app version, language, IP address, crash and error logs, and how you use app features. We use this to keep the service secure, prevent fraud and fix problems. The ridons.com website uses only the cookies listed in {{section 14|#website-waitlist-and-cookies}}.",
+          text: "The law says we must have a legal reason for every use of your data:",
         },
-        { type: "h3", text: "3.4 From other sources" },
         {
           type: "ul",
           items: [
-            "**Other users** – ratings, comments and complaints about you.",
-            "**Government and regulators** – identity verification through [NIDA / Irembo] where available, and confirmation of licences or authorisations from RURA or Rwanda National Police.",
-            "**Insurers and mobile money providers** – policy validity, payment confirmations and refunds.",
-            "**Police or emergency services** – information about an incident on a Ridons trip.",
+            "**Contract:** we need it to give you the service.",
+            "**Legal duty:** the law or RURA requires it.",
+            "**Consent:** you said yes. You can take it back at any time.",
+            "**Fair interest:** we have a fair reason, and it does not override your rights.",
+            "**Protecting life:** someone's life or health is at risk.",
           ],
         },
-      ],
-    },
-    {
-      id: "why-we-use-your-data",
-      title: "Why we use your data and our legal basis",
-      blocks: [
+        { type: "h3", text: "From everyone" },
         {
           type: "table",
-          head: ["Purpose", "Data used", "Legal basis (Law No 058/2021)"],
+          head: ["What we collect", "Why", "Legal reason"],
           rows: [
-            ["Create and manage your account", "Account, identity", "Performance of our contract with you"],
-            ["Show reference fares, send offers to nearby riders, match and navigate trips", "Location, trip data", "Contract"],
+            ["Name, phone number, language. Photo and email if you add them.", "To open and secure your account", "Contract"],
             [
-              "Verify riders before their first trip and keep checking documents",
-              "Rider identity, licences, background check",
-              "Legal obligation (RURA Art 14) and contract",
+              "Trips: pickup, destination, route, times, offers, agreed price, start code, receipts",
+              "To match you, record the price and give you receipts",
+              "Contract",
+            ],
+            ["Your precise location (see {{section 4|#location}})", "To match you, guide the trip and keep it safe", "Contract; protecting life"],
+            [
+              "Payments: mobile-money number, transaction references, refunds, commission, payouts. We do not store card numbers.",
+              "To take and send money and keep accounts",
+              "Contract; legal duty (tax and accounting)",
             ],
             [
-              "Safety: SOS, live tracking, trip sharing, incident handling",
-              "Location, trip, safety data",
-              "Legitimate interest in safety; vital interests in an emergency",
+              "Safety: SOS alerts, trip-sharing links, names and numbers of trusted contacts",
+              "To get help quickly",
+              "Protecting life; contract",
             ],
+            ["Messages and calls made through the app, if you use them", "So rider and passenger can find each other", "Contract"],
             [
-              "Payments, receipts, rider earnings statements and commission",
-              "Payment, earnings",
-              "Contract; legal obligation (tax and accounting)",
+              "Support: your messages, emails and complaints. Recordings of support calls. We tell you at the start of every recorded call, and you can ask us not to record it.",
+              "To help you, solve complaints and check the quality of our help",
+              "Contract; legal duty (complaints); fair interest (recordings)",
             ],
-            ["Complaints, refunds and compensation", "Trip, communications, payment", "Contract; legal obligation (RURA Art 18)"],
-            ["Detect and prevent fraud, account sharing and misuse", "Device, trip, selfie re-checks", "Legitimate interest; legal obligation"],
-            ["Reports and data access for RURA and other authorities", "Trip, rider, incident, complaint data", "Legal obligation (RURA Arts 15(1)(p), 23)"],
+            ["Ratings and comments", "To keep standards high", "Fair interest"],
+            ["Signs of fraud, such as fake accounts, fake GPS or false trips", "To stop fraud and misuse", "Fair interest; legal duty"],
             [
-              "Improve the app and plan services (using aggregated or de-identified data where possible)",
-              "Usage, trip",
-              "Legitimate interest",
+              "Phone model, operating system, app version, IP address, crash reports, app performance data, which screens you use, and a notification token so we can send you ride updates",
+              "To fix faults, protect the app and improve it",
+              "Fair interest",
             ],
-            [
-              "Share a rider's verified record with savings, insurance or finance partners",
-              "Trip count, earnings, tenure, ratings",
-              "Consent – can be withdrawn at any time",
-            ],
-            ["Marketing messages and promotions", "Contact, language", "Consent – opt out in the app or by replying STOP"],
+            ["Anything RURA or another authority is entitled to ask for", "To follow the law", "Legal duty"],
+            ["Your contact details and notification choices", "To send you news and offers. Optional.", "Consent"],
+            ["Answers to pilot surveys. Optional.", "To learn whether Ridons helps riders", "Consent"],
           ],
+        },
+        { type: "h3", text: "From riders, also" },
+        {
+          type: "table",
+          head: ["What we collect", "Why", "Legal reason"],
+          rows: [
+            [
+              "National ID, driving licence, RURA permit, insurance, cooperative membership, motorcycle details, mobile-money number",
+              "To check you may legally carry passengers, and to pay you",
+              "Legal duty; contract",
+            ],
+            [
+              "A live selfie matched to your ID photo. A background check, where the law allows.",
+              "To confirm you are who you say you are and to protect passengers",
+              "Consent; legal duty (sensitive data, see {{section 3|#sensitive}})",
+            ],
+            ["Earnings, commission and payouts", "To pay you and build your record", "Contract"],
+            [
+              "Your record, shared with a bank, insurer or saving scheme (see {{section 5|#record}})",
+              "To help you get finance, savings or cover",
+              "Consent, each time",
+            ],
+          ],
+        },
+        { type: "h3", text: "Permissions the apps ask for" },
+        {
+          type: "p",
+          text: 'Your phone asks you before the app can use any of these. Before the bigger ones (background location and the selfie check), the app first shows its own screen explaining what it collects and why, and you choose "Allow" or "Not now".',
+        },
+        {
+          type: "ul",
+          items: [
+            "**Location:** to find and guide rides. Rider app: also in the background while you are online ({{section 4|#location}}).",
+            "**Camera:** for your profile photo and, for riders, photos of documents and the live selfie.",
+            "**Photos and files:** only the picture or document you choose to upload.",
+            "**Microphone:** only for calls made through the app, if you use them.",
+            "**Notifications:** for ride updates, receipts and safety alerts.",
+          ],
+        },
+        { type: "h3", text: "What we do not collect" },
+        {
+          type: "p",
+          text: "We do not read your SMS messages, call log, contact list or the list of other apps on your phone. To add a trusted contact you pick one person from your phone's contact picker; we do not upload your address book. We do not collect your phone's IMEI, SIM serial number or advertising ID, and we do not use your data for advertising.",
+        },
+        { type: "h3", text: "Where we get your data" },
+        {
+          type: "p",
+          text: "Mostly from you. Also from your phone (location, device), from the other person on your trip (ratings, reports), from the person who booked a ride for you (your name and phone number), and for riders from your cooperative and from an identity-verification provider, where we use one.",
+        },
+        { type: "h3", text: "What if you do not give it?" },
+        {
+          type: "p",
+          text: "Some data is a must. Without your name, phone number and location we cannot give you a ride. Without valid documents and the identity check a rider cannot join. Your photo, email, marketing choices and survey answers are optional.",
         },
       ],
     },
     {
-      id: "your-location",
+      id: "sensitive",
+      title: "Sensitive data",
+      blocks: [
+        {
+          type: "p",
+          text: 'Your selfie match is biometric data. A background check can show criminal records. The law treats both as sensitive. Before we collect them, the rider app shows a separate screen explaining what we check and why, and asks you to tap "I agree". We use them only to check riders. We keep them separate from other data, encrypted, and very few staff can see them. We do not share them, except with an identity-verification provider acting for us, or where the law requires.',
+        },
+      ],
+    },
+    {
+      id: "location",
       title: "Your location",
       blocks: [
         {
           type: "ul",
           items: [
-            "**Passengers:** the app uses precise location while you have it open to book a ride and during your trip. It does not track you in the background when you are not on a trip.",
-            "**Riders:** the app uses precise location whenever you are online, including when the app is in the background, so that nearby passengers' offers can reach you. When you go offline, location collection stops.",
-            "Live location during a trip is visible to the other person on the trip and to anyone you share the trip with.",
-            "You can turn location permission off in your phone settings, but booking and accepting rides will not work without it.",
+            "**Passengers:** we use your location while the Ridons app is open on your screen, to find your pickup point and show your trip. We do not collect it when the app is closed or in the background.",
+            '**Riders:** before asking for location permission, the rider app shows this notice: "Ridons Rider collects location data to show you nearby ride requests, guide your trips and share your position with your passenger and our safety team, even when the app is closed or not in use, while you are online." When you go offline, collection stops.',
+            "You can turn location off in your phone settings at any time. Booking and riding will then not work.",
           ],
         },
       ],
     },
     {
-      id: "what-other-users-see",
-      title: "What other users see",
-      blocks: [
-        {
-          type: "table",
-          head: ["Before and during a trip, the passenger sees", "The rider sees"],
-          rows: [
-            [
-              "Rider's first name, photo, plate number, motorcycle description, average rating, live location, and the agreed fare",
-              "Passenger's first name, average rating, pickup point and destination, live location (after accepting) and the offer",
-            ],
-          ],
-        },
-        {
-          type: "p",
-          text: "Phone calls between passengers and riders go through [masked numbers / in-app calling], so neither party sees the other's real number. [If masking is not live at launch, say so here.]",
-        },
-        { type: "p", text: "Individual ratings and comments are never shown with the name of the person who gave them." },
-      ],
-    },
-    {
-      id: "automated-decisions-and-ratings",
-      title: "Automated decisions and ratings",
+      id: "record",
+      title: "A rider's record",
       blocks: [
         {
           type: "p",
-          text: "We use automated rules to calculate reference fares, decide which nearby riders see an offer, check offers stay within the allowed range, pause rider accounts when a document expires and flag possible fraud. These rules are documented and reviewed by our team.",
+          text: "Every trip you finish adds to your record: the trip, the price, how it was paid and our commission.",
         },
         {
           type: "ul",
           items: [
-            "No passenger or rider is permanently removed from Ridons by a computer alone. A person reviews the case and you get reasons and a chance to respond. A temporary suspension may happen straight away where needed for safety or to stop fraud (RURA Art 17(6)).",
-            "You may ask us to explain an automated decision about you and to have a person review it.",
-            "Low ratings lead first to support and coaching, not automatic removal.",
+            "You can see it and download it at any time while you have an account.",
+            "Nobody outside Ridons sees it unless you agree, the law says so, or someone's life is in danger.",
+            "If a bank, insurer or saving scheme works with us, the app asks you first, on its own screen. We tell you who, what will be shared, why and for how long. You can say no.",
+            "You can take your consent back in the app. We then stop sharing. What was already shared stays with that organisation, under its own privacy notice.",
+            "Your record is not a credit score. The organisation decides for itself. Ridons never promises a loan, insurance or income.",
+            "We never sell your record. We may publish figures that cannot identify anyone, like average trips per day across all riders.",
           ],
         },
       ],
     },
     {
-      id: "who-we-share-data-with",
-      title: "Who we share data with",
+      id: "share",
+      title: "Who we share your data with",
       blocks: [
-        {
-          type: "table",
-          head: ["Recipient", "What and why"],
-          rows: [
-            ["The other person on your trip", "See {{section 6|#what-other-users-see}}"],
-            ["Your trusted contacts", "Trip-sharing link and SOS alerts, only when you choose"],
-            [
-              "Service providers working for us",
-              "Cloud hosting, maps, SMS and one-time codes, mobile money providers, customer support tools, identity checks. They may use the data only to provide their service to us, under written contracts that protect it. List: [link to B9 outsourced providers register summary]",
-            ],
-            [
-              "RURA",
-              "Regulatory reports and access to trip, rider, complaint and safety data as the regulation requires, including through a regulatory data connection",
-            ],
-            [
-              "Police, emergency services and courts",
-              "When you press SOS, when there is a safety incident, or when we receive a lawful request. We check that requests are lawful and share only what is needed.",
-            ],
-            ["Insurers", "To support claims after an accident on a Ridons trip"],
-            ["Financial-inclusion partners (riders only)", "Only with the rider's consent – see {{section 9|#riders-verified-record}}"],
-            ["Rwanda Revenue Authority and auditors", "Where required for tax and accounting"],
-            ["A buyer or investor", "If Ridons is merged or sold, your data may transfer under this policy; we will tell you first"],
-          ],
-        },
-        { type: "p", text: "**We do not sell personal data, and we do not share it with advertisers.**" },
-      ],
-    },
-    {
-      id: "riders-verified-record",
-      title: "Riders: your verified record and financial inclusion",
-      blocks: [
-        {
-          type: "p",
-          text: "Every completed trip builds a verified record of your work. With your permission, Ridons can share a summary (for example, number of trips, months active, average earnings and rating) with partners such as Ejo Heza, RSSB schemes, insurers, savings groups or lenders, so you can save, get cover or apply for finance.",
-        },
         {
           type: "ul",
           items: [
-            "We ask you separately for each partner and show exactly what will be shared.",
-            "Saying no never affects the trips you get or how we treat you.",
-            "You can withdraw consent in the app at any time. Partners then receive no new data from us.",
-            "Each partner handles the data under its own privacy policy once it receives it.",
+            "**The other person on your trip.** Passengers see the rider's first name, photo, plate number, rating and live position. Riders see the passenger's first name, rating, pickup and destination. If you call each other, the other person may see your phone number.",
+            "**Companies that help us run Ridons (service providers), including tools built into our apps.** They work only on our instructions, under written agreements, and may not use your data for themselves. They include: our software developer and technical support provider, Getech Solutions (Kigali); cloud hosting and data storage; push notifications; maps and route calculation; SMS and sign-in codes; crash reporting and app performance; identity verification for riders, where we use it (if a provider uses automated face matching, a person on our team reviews any failed match); and mobile-money operators (MTN MoMo and Airtel Money), to process payments. You can ask us for the current list of these companies by writing to {{contact@ridons.com|mailto:contact@ridons.com?subject=Privacy}}.",
+            "**RURA and other authorities,** when the law or our licence requires it.",
+            "**Police, ambulance and other emergency services,** when you press SOS, when someone may be in danger, or when the law requires it.",
+            "**Insurers,** to handle a claim after an accident.",
+            "**Your trusted contacts,** when you share a trip or press SOS.",
+            "**Banks, insurers or saving schemes,** only for riders, only after you agree each time ({{section 5|#record}}).",
+            "**An independent evaluator,** for the pilot. They get data without names or phone numbers.",
+            "**A new owner,** if Ridons is ever sold or merged. They must follow this policy, and we will tell you first.",
           ],
+        },
+        {
+          type: "p",
+          text: "We do not sell your data. We do not share it with advertisers.",
         },
       ],
     },
     {
-      id: "where-your-data-is-stored",
+      id: "storage",
       title: "Where your data is stored",
       blocks: [
         {
           type: "p",
-          text: "Your data is stored on [provider, e.g. Google Cloud / Firebase] servers located in [country / region]. [If any personal data is stored outside Rwanda: we do so only with the authorisation required under Law No 058/2021 and with safeguards such as encryption and contracts. We have notified RURA as the draft Regulation requires (Art 17(3)). Lawyer to confirm the exact wording and status of the NCSA authorisation.]",
+          text: "We store your data on secure servers. Rwandan law lets us store or send personal data outside Rwanda only with authorisation from NCSA. Where a service provider stores or processes data outside Rwanda, we do so only as NCSA allows, and we protect the data with written contracts and security measures. We will update this section if where we store your data changes.",
         },
       ],
     },
     {
-      id: "how-long-we-keep-data",
-      title: "How long we keep data",
+      id: "retention",
+      title: "How long we keep your data",
       blocks: [
         {
           type: "table",
-          head: ["Data", "How long"],
+          head: ["Data", "While you have an account", "After you delete your account"],
           rows: [
-            ["Trip, fare and payment records, receipts", "[5 years, or longer if RURA or tax law requires]"],
-            ["Detailed GPS points from trips", "[90 days], then only the trip summary and route are kept"],
-            ["Rider location while online but not on a trip", "[30 days]"],
-            ["Rider verification documents", "While the account is active plus [2] years"],
-            ["Complaints, safety incidents and SOS records", "[5] years, or until any legal case ends"],
-            ["Masked call and chat records", "[90 days], unless needed for a complaint or incident"],
-            ["Closed accounts", "Deleted or anonymised within [90] days, except records the law requires us to keep"],
+            ["Name, phone, photo, email, settings", "Kept", "Deleted within 30 days"],
+            ["Exact location points", "90 days, then only a route summary", "Deleted within 30 days"],
+            ["In-app messages", "3 months after the trip", "Deleted within 30 days"],
+            ["Support call recordings", "90 days", "Deleted within 30 days"],
+            ["Marketing choices and survey answers", "Until you take consent back; surveys until the study ends", "Deleted or made anonymous within 30 days"],
+            ["Trip, payment and commission records", "Kept", "Kept for 10 years, as the tax procedures law (Law N° 020/2023) requires, then deleted"],
+            ["Rider documents, selfie and background check", "Kept while you ride with us", "Kept for 2 years to answer safety complaints and regulator checks, then deleted"],
+            ["SOS alerts and accident reports", "Until the matter is closed", "Kept 5 years after the matter is closed, for safety and legal claims"],
+            ["Complaints and support records", "3 years", "Kept 3 years, to show how complaints were handled"],
+            ["Fraud and safety flags", "Kept", "Kept 2 years, to stop the same fraud or abuse happening again"],
+            ["Records of your consent", "While it is active", "Kept 5 years as proof"],
+            ["Commission a rider still owes", "Kept", "Kept only until it is settled"],
           ],
+        },
+        {
+          type: "p",
+          text: "Anything we keep after deletion is used only for the reason shown and is not used to run your account. If a complaint, dispute or the law needs us to keep something longer, we keep it only as long as needed.",
         },
       ],
     },
     {
-      id: "how-we-protect-your-data",
+      id: "security",
       title: "How we protect your data",
       blocks: [
         {
           type: "p",
-          text: "We encrypt data in transit and at rest, limit staff access to what each role needs, require multi-factor login for the admin portal, keep audit logs of who views and changes data, back up regularly and test our security, including by an independent penetration test. Staff with access sign confidentiality agreements.",
+          text: "We encrypt data when it travels (HTTPS/TLS) and when it is stored. Staff see only what their job needs. Our admin portal needs a second step to log in. We keep logs of who looked at what, back up our systems and test our security regularly.",
+        },
+        {
+          type: "p",
+          text: "If a breach puts your data at risk, we tell NCSA within 48 hours. Once we are licensed, we also tell RURA within 24 hours of a serious incident. If the risk to you is high, we tell you without delay.",
         },
       ],
     },
     {
-      id: "if-something-goes-wrong",
-      title: "If something goes wrong",
+      id: "automated",
+      title: "Decisions made by the app",
       blocks: [
         {
           type: "p",
-          text: "If a personal data breach happens, we will contain it, notify NCSA within [48 hours – confirm] as Law No 058/2021 requires, inform RURA within 24 hours of a serious incident (draft Regulation Art 17(4)(e)), and tell affected users without delay when the breach is likely to put them at risk, explaining what happened and what to do.",
+          text: "The app works out the reference price, decides which riders see an offer, flags possible fraud and pauses a rider whose document has expired. It does not use your sex, religion, ethnicity or disability. A person checks every fraud flag and every low-rating case before any lasting step. The app never closes an account for good on its own, except where we must act at once to protect someone's safety or stop fraud. You can ask how a decision about you was made and ask a person to look at it again.",
         },
       ],
     },
     {
-      id: "website-waitlist-and-cookies",
-      title: "Website, waitlist and cookies",
-      blocks: [
-        {
-          type: "p",
-          text: "If you join our waitlist on ridons.com we keep your name, phone number or email and area, only to tell you when Ridons launches near you. The website uses [essential cookies only / analytics cookies with consent – confirm with developer].",
-        },
-      ],
-    },
-    {
-      id: "your-rights",
+      id: "rights",
       title: "Your rights",
       blocks: [
-        { type: "p", text: "Under Law No 058/2021 you have the right to:" },
+        { type: "p", text: "Under Law N° 058/2021 you can:" },
         {
           type: "ul",
           items: [
-            "be informed about how your data is used (this policy);",
-            "get a copy of your data;",
-            "correct data that is wrong or incomplete;",
-            "ask us to delete data we no longer need or have no legal basis to keep;",
-            "object to, or ask us to restrict, certain processing;",
-            "receive your data in a format you can take elsewhere (for example, a rider's trip and earnings history);",
-            "not be subject to a decision based only on automated processing that significantly affects you;",
-            "withdraw consent at any time, without affecting what was done before;",
-            "be represented by someone you choose when exercising these rights.",
+            "know how your data is used (this policy);",
+            "see the data we hold about you and get a copy;",
+            "correct data that is wrong;",
+            "ask us to delete your data when we have no good reason to keep it;",
+            "ask us to limit how we use your data;",
+            "object to uses based on our fair interest, and to marketing;",
+            "take back any consent you gave, in Settings, then Privacy;",
+            "ask for a person to review an automated decision;",
+            "riders: download your trip and earnings record in a common format, to take to another platform or bank;",
+            "complain to NCSA.",
           ],
         },
         {
           type: "p",
-          text: "**How:** use Settings → Privacy in the app, email [privacy@ridons.com], or visit our office. We may ask you to confirm your identity. We reply within [30] days, free of charge. If we cannot do what you ask (for example, because the law requires us to keep trip records), we will explain why.",
+          text: "**How:** go to Settings, then Privacy in the app, or write to {{contact@ridons.com|mailto:contact@ridons.com?subject=Privacy}}. We may ask you to prove who you are. We reply within 30 days. It is free.",
+        },
+        { type: "h3", text: "Deleting your account and data" },
+        { type: "p", text: "This works for passengers and riders:" },
+        {
+          type: "ul",
+          items: [
+            "**In the app:** Settings, then Account, then Delete account.",
+            "**On the web, without the app:** follow the steps at {{ridons.com/delete-account|/legal/delete-account}}.",
+          ],
         },
         {
           type: "p",
-          text: "**Complaints:** please contact us first. You may also complain to the National Cyber Security Authority (NCSA), [website / contact].",
+          text: "We delete your account and personal data within 30 days, except what {{section 8|#retention}} says we must keep, for the reasons shown there. Riders: download your record first if you want it, because it is deleted with your account. Money you owe us, or we owe you, does not stop the deletion; we keep only the record needed to settle it. Pausing, logging out or deactivating an account is not deletion.",
         },
       ],
     },
@@ -383,26 +338,46 @@ export const privacy: LegalDoc = {
       blocks: [
         {
           type: "p",
-          text: "You must be 18 or older to open a Ridons account. A child may travel only on a ride booked by a parent or guardian who accepts responsibility for the trip. We do not knowingly collect data from children; if we learn a child has an account, we will close it.",
+          text: "You must be 18 or older to have a Ridons account. The apps are not made for children. A parent or guardian can book a ride for a child. We collect nothing about a child beyond what that booking needs.",
         },
       ],
     },
     {
-      id: "changes-to-this-policy",
+      id: "cookies",
+      title: "Our website and cookies",
+      blocks: [
+        {
+          type: "p",
+          text: "ridons.com uses cookies that the site needs to work. If you accept them, we also use analytics cookies to see how the site is used. You can refuse non-essential cookies in the cookie banner or in your browser. We do not use advertising cookies or trackers on the website or in the apps.",
+        },
+      ],
+    },
+    {
+      id: "changes",
       title: "Changes to this policy",
       blocks: [
         {
           type: "p",
-          text: "We will tell you in the app and by SMS at least [14] days before a material change takes effect. The date at the top shows when the policy was last updated. Earlier versions are available on request.",
+          text: "If we make an important change, we tell you in the app and by SMS 30 days before it starts. If a change means we want to use your data in a new way, we ask for your permission again in the app. The date at the top shows the latest update.",
         },
       ],
     },
     {
-      id: "contact-us",
-      title: "Contact us",
+      id: "contact",
+      title: "Contact and complaints",
       blocks: [
-        { type: "p", text: "[Company legal name], KG 24 St, Kigali, Rwanda" },
-        { type: "p", text: "**Data Protection Officer:** [privacy@ridons.com] · **Support:** [support number / WhatsApp] · ridons.com" },
+        {
+          type: "p",
+          text: "Data Protection Officer, Aivize Labs Ltd (Ridons), KG 24 Ave, Gasabo, Kigali, Rwanda · Email: {{contact@ridons.com|mailto:contact@ridons.com?subject=Privacy}} · Phone / WhatsApp: {{+250 789 914 381|tel:+250789914381}}",
+        },
+        {
+          type: "p",
+          text: "If we do not solve your problem, you can complain to the National Cyber Security Authority (NCSA), Data Protection and Privacy Office.",
+        },
+        {
+          type: "p",
+          text: "If you would like this policy explained in Kinyarwanda, contact us and we will help.",
+        },
       ],
     },
   ],

@@ -1,14 +1,12 @@
 import Link from "next/link";
 import ContactButton from "@/components/contact/ContactButton";
-import { LEGAL_DOCS, LEGAL_STATUS, type Block, type LegalDoc } from "@/lib/legal";
+import { LEGAL_DOCS, type Block, type LegalDoc } from "@/lib/legal";
 import LegalToc, { BackToTop, PrintButton } from "./LegalToc";
 import RichText, { plainText } from "./RichText";
 import styles from "./Legal.module.css";
 
-const draft = LEGAL_STATUS === "draft";
-
 function Text({ text }: { text: string }) {
-  return <RichText text={text} highlightPlaceholders={draft} />;
+  return <RichText text={text} highlightPlaceholders={false} />;
 }
 
 function BlockView({ block }: { block: Block }) {
@@ -129,14 +127,6 @@ export default function LegalDocument({ doc }: { doc: LegalDoc }) {
           <PrintButton />
         </div>
       </header>
-
-      {draft && (
-        <div className={styles.draftNotice} role="note">
-          <strong>Draft – under legal review.</strong> This document is being finalised with our lawyers and the
-          Rwanda Utilities Regulatory Authority (RURA). <mark className={styles.placeholder}>Highlighted</mark> details
-          will be completed before Ridons launches.
-        </div>
-      )}
 
       <div className={styles.layout}>
         <aside className={styles.aside}>
